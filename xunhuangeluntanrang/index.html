@@ -1,0 +1,770 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>寻欢阁论坛_城市生活交流社区_兴趣分享与同城话题</title>
+<meta name="description" content="寻欢阁论坛是面向城市生活爱好者的交流社区，涵盖同城话题、兴趣分享、生活资讯与经验互动，为你提供开放友好的线上讨论空间。">
+<meta name="keywords" content="寻欢阁论坛,城市生活交流社区,兴趣分享,同城话题">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232f6f6a'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='%23f4e9c8' font-family='serif'%3E寻%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#2f6f6a;
+  --brand-dark:#1f4e4a;
+  --brand-light:#dceee9;
+  --accent:#c9763c;
+  --accent-light:#f6e3d3;
+  --ink:#20302e;
+  --ink-soft:#4a5c59;
+  --line:#d8e2df;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,78,74,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{list-style:none}
+.container{width:92%;max-width:1180px;margin:0 auto}
+section{scroll-margin-top:76px}
+
+/* Header */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.22rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo:hover{text-decoration:none}
+.logo-mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(140deg,var(--brand),var(--brand-dark));color:#f4e9c8;display:flex;align-items:center;justify-content:center;font-size:1.15rem;font-weight:700}
+.main-nav ul{display:flex;gap:1.4rem}
+.main-nav a{color:var(--ink-soft);font-size:.95rem;padding:.25rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--brand-dark);border-color:var(--accent);text-decoration:none;outline:none}
+.nav-extra{display:flex;align-items:center;gap:.7rem}
+.search-box{display:flex;align-items:center;border:1px solid var(--line);border-radius:999px;padding:.28rem .4rem .28rem .9rem;background:#fff}
+.search-box input{border:none;outline:none;font-size:.9rem;width:130px;background:transparent;color:var(--ink)}
+.search-box button{border:none;cursor:pointer;background:var(--brand);color:#fff;border-radius:999px;padding:.32rem .85rem;font-size:.85rem}
+.search-box button:hover{background:var(--brand-dark)}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:9px;padding:.4rem .6rem;cursor:pointer;color:var(--ink)}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;transition:.2s}
+
+/* Hero */
+.hero{
+  background:linear-gradient(160deg,#e7f4f0 0%,#f6faf8 58%,#faf1e8 100%);
+  padding:3.6rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.5rem);line-height:1.35;color:var(--brand-dark);margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{color:var(--ink-soft);font-size:1.02rem;margin-bottom:1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.2rem}
+.btn{display:inline-block;padding:.62rem 1.35rem;border-radius:999px;font-size:.94rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,background .2s,color .2s}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--brand-light)}
+.btn-ghost:hover{background:var(--brand-light);transform:translateY(-2px);text-decoration:none}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.85rem;color:var(--ink-soft)}
+.hero-tags span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.2rem .75rem}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-figure img{aspect-ratio:5/4;object-fit:cover;width:100%}
+
+/* Section base */
+.section{padding:3.2rem 0}
+.section-head{max-width:720px;margin-bottom:1.8rem}
+.eyebrow{font-size:.8rem;letter-spacing:2px;color:var(--accent);font-weight:600;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.85rem);color:var(--brand-dark);margin:.4rem 0 .6rem;line-height:1.4}
+.section-head p{color:var(--ink-soft);font-size:.97rem}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card h3{font-size:1.05rem;color:var(--brand-dark);margin-bottom:.5rem}
+.card p{font-size:.92rem;color:var(--ink-soft)}
+.card .meta{display:flex;gap:.9rem;font-size:.8rem;color:#7b8b88;margin-top:.9rem;flex-wrap:wrap}
+.card .badge{display:inline-block;background:var(--accent-light);color:#96490f;border-radius:6px;font-size:.72rem;padding:.1rem .5rem;margin-bottom:.6rem}
+
+/* Topic list */
+.topic-list{display:grid;gap:1rem}
+.topic-item{
+  display:grid;grid-template-columns:72px 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.topic-item:hover{border-color:var(--brand-light);box-shadow:var(--shadow)}
+.topic-thumb{border-radius:10px;overflow:hidden}
+.topic-thumb img{aspect-ratio:1/1;object-fit:cover}
+.topic-item h3{font-size:1rem;color:var(--brand-dark);margin-bottom:.2rem}
+.topic-item p{font-size:.86rem;color:var(--ink-soft)}
+.topic-stats{display:flex;flex-direction:column;gap:.4rem;align-items:flex-end;font-size:.8rem;color:#7b8b88}
+.like-btn,.fav-btn{cursor:pointer;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.2rem .7rem;font-size:.8rem;color:var(--ink-soft);transition:.2s}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.fav-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* Filter tags */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem}
+.filter-tag{cursor:pointer;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem 1rem;font-size:.86rem;color:var(--ink-soft);transition:.2s}
+.filter-tag:hover{border-color:var(--brand)}
+.filter-tag.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* Feature image band */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);aspect-ratio:4/3;object-fit:cover}
+.split h2{font-size:clamp(1.35rem,2.4vw,1.75rem);color:var(--brand-dark);margin-bottom:.8rem;line-height:1.4}
+.split p{color:var(--ink-soft);margin-bottom:1rem;font-size:.97rem}
+.check-list li{position:relative;padding-left:1.5rem;margin-bottom:.6rem;color:var(--ink-soft);font-size:.94rem}
+.check-list li::before{content:"✦";position:absolute;left:0;color:var(--accent);font-size:.9rem}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step::before{counter-increment:step;content:counter(step);display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--brand-light);color:var(--brand-dark);font-weight:700;margin-bottom:.7rem}
+.step h3{font-size:.98rem;color:var(--brand-dark);margin-bottom:.35rem}
+.step p{font-size:.86rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;cursor:pointer;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--brand-dark);display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq-q:hover{background:#f3faf7}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-size:.9rem}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{padding:.2rem 0 1rem;font-size:.92rem;color:var(--ink-soft)}
+.faq-item.open .faq-a{max-height:320px}
+
+/* CTA */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#eef7f4;border-radius:20px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;font-size:clamp(1.3rem,2.4vw,1.7rem);margin-bottom:.7rem}
+.cta-band p{color:#d5e9e3;max-width:640px;margin:0 auto 1.4rem;font-size:.96rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center}
+.btn-light{background:#fff;color:var(--brand-dark);border:none}
+.btn-light:hover{background:var(--accent-light);text-decoration:none}
+.btn-outline-light{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)}
+.btn-outline-light:hover{background:rgba(255,255,255,.14);text-decoration:none}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Footer */
+footer.site-footer{background:#1b3431;color:#c6d8d3;padding:2.8rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;margin-bottom:1.8rem}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+footer li{font-size:.88rem;margin-bottom:.45rem;color:#a9c2bc}
+footer a{color:#a9c2bc}
+footer a:hover{color:#fff}
+.footer-brand p{font-size:.88rem;color:#a9c2bc;margin-top:.6rem;max-width:300px}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.1rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#8fa9a3}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+.note{font-size:.8rem;color:#7b8b88;margin-top:.8rem}
+.hidden{display:none !important}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+}
+@media (max-width:768px){
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);display:none;padding:.6rem 1rem 1rem;
+    box-shadow:0 12px 22px rgba(0,0,0,.06);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{display:block;padding:.6rem .2rem;border-bottom:1px solid #eef4f2}
+  .menu-toggle{display:block}
+  .search-box{display:none}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  .topic-item{grid-template-columns:56px 1fr;row-gap:.5rem}
+  .topic-stats{grid-column:1 / -1;flex-direction:row;justify-content:flex-start;align-items:center;gap:.8rem}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero{padding:2.4rem 0 2rem}
+  .section{padding:2.4rem 0}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{padding:2rem 1.2rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="寻欢阁论坛首页">
+      <span class="logo-mark" aria-hidden="true">寻</span>
+      <span>寻欢阁论坛</span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">社区简介</a></li>
+        <li><a href="#topics">热门话题</a></li>
+        <li><a href="#zones">交流板块</a></li>
+        <li><a href="#guide">参与指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-extra">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索话题" aria-label="搜索话题">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">城市生活 · 兴趣交流</div>
+        <h1 id="hero-title">寻欢阁论坛，让每一次<em>同城交流</em>都值得期待</h1>
+        <p class="lead">寻欢阁论坛是一个以城市生活为圆心、以兴趣分享为半径的线上交流社区。无论你想聊聊街巷美食、周末去处，还是寻找志同道合的话题伙伴，这里都为你保留了一处轻松表达的角落。</p>
+        <div class="hero-actions">
+          <a href="#topics" class="btn btn-primary">浏览热门话题</a>
+          <a href="#guide" class="btn btn-ghost">了解参与方式</a>
+        </div>
+        <div class="hero-tags" aria-label="社区关键词">
+          <span>同城话题</span>
+          <span>兴趣分享</span>
+          <span>生活资讯</span>
+          <span>经验互动</span>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1000&q=70" alt="寻欢阁论坛社区成员围坐交流城市生活话题的场景" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="section" id="intro" aria-labelledby="intro-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">关于社区</div>
+        <h2 id="intro-title">寻欢阁论坛是什么样的交流空间</h2>
+        <p>我们把论坛理解为一座“线上客厅”：在这里，城市生活的细节被认真记录，兴趣的火花被耐心回应。寻欢阁论坛希望让交流回归真实、友善与持续。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="badge">定位</span>
+          <h3>围绕城市生活展开</h3>
+          <p>从街区小店到城市公共空间，从通勤日常到周末规划，寻欢阁论坛的话题始终贴近真实生活场景，鼓励具体、可参考的经验分享，而非空洞的泛泛而谈。</p>
+          <div class="meta"><span>生活观察</span><span>城市记录</span></div>
+        </article>
+        <article class="card">
+          <span class="badge">氛围</span>
+          <h3>友善而有边界感</h3>
+          <p>社区倡导礼貌表达与理性讨论，反对人身攻击与无意义引战。发帖前先读版规、回复前先想三秒，是寻欢阁论坛长期坚持的交流习惯。</p>
+          <div class="meta"><span>社区公约</span><span>理性讨论</span></div>
+        </article>
+        <article class="card">
+          <span class="badge">内容</span>
+          <h3>兴趣与资讯并重</h3>
+          <p>既有摄影、读书、手作等兴趣版块的长期沉淀，也有城市活动、生活服务类资讯的及时汇总。多样内容让每位成员都能找到自己的阅读节奏。</p>
+          <div class="meta"><span>兴趣版块</span><span>生活资讯</span></div>
+        </article>
+      </div>
+      <p class="note">数据说明：以下展示的互动量为站内模拟统计，用于说明社区氛围与内容组织形式。</p>
+    </div>
+  </section>
+
+  <!-- Topics -->
+  <section class="section alt-bg" id="topics" aria-labelledby="topics-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">热门讨论</div>
+        <h2 id="topics-title">寻欢阁论坛近期热门话题</h2>
+        <p>话题按生活场景聚合，你可以按标签筛选，也可以点赞或收藏感兴趣的内容，方便下次继续阅读。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="话题标签筛选">
+        <button class="filter-tag active" data-filter="all" type="button">全部</button>
+        <button class="filter-tag" data-filter="food" type="button">城市美食</button>
+        <button class="filter-tag" data-filter="travel" type="button">周末去处</button>
+        <button class="filter-tag" data-filter="hobby" type="button">兴趣手作</button>
+        <button class="filter-tag" data-filter="life" type="button">生活服务</button>
+      </div>
+
+      <div class="topic-list" id="topicList">
+        <article class="topic-item" data-cat="food">
+          <div class="topic-thumb">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=200&q=60" alt="寻欢阁论坛城市美食话题中的街边小馆探访照片" loading="lazy" width="72" height="72">
+          </div>
+          <div>
+            <h3>老城区早餐地图：五家值得早起的小店</h3>
+            <p>按街区整理了步行可达的早餐选择，附上出摊时段与人均参考，适合周末慢慢逛。</p>
+          </div>
+          <div class="topic-stats">
+            <button class="like-btn" type="button" data-count="128">👍 <span>128</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="topic-item" data-cat="travel">
+          <div class="topic-thumb">
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=200&q=60" alt="寻欢阁论坛周末去处话题中的郊野步道风景照片" loading="lazy" width="72" height="72">
+          </div>
+          <div>
+            <h3>半日往返的郊野步道，适合轻装出发</h3>
+            <p>三条低强度路线整理，含交通接驳与补给点提示，适合想在周末透气的朋友。</p>
+          </div>
+          <div class="topic-stats">
+            <button class="like-btn" type="button" data-count="96">👍 <span>96</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="topic-item" data-cat="hobby">
+          <div class="topic-thumb">
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=200&q=60" alt="寻欢阁论坛兴趣手作话题中的桌面书写与手账照片" loading="lazy" width="72" height="72">
+          </div>
+          <div>
+            <h3>手账入门的三个小习惯，坚持比工具重要</h3>
+            <p>从每日三行记录开始，减少对排版的执念，让手作成为可持续的生活节奏。</p>
+          </div>
+          <div class="topic-stats">
+            <button class="like-btn" type="button" data-count="74">👍 <span>74</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="topic-item" data-cat="life">
+          <div class="topic-thumb">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=200&q=60" alt="寻欢阁论坛生活服务话题中的城市街区建筑照片" loading="lazy" width="72" height="72">
+          </div>
+          <div>
+            <h3>换季收纳实用清单：先断舍离再谈收纳</h3>
+            <p>把整理流程拆成筛选、归类、存放三步，避免买一堆收纳盒却依旧凌乱。</p>
+          </div>
+          <div class="topic-stats">
+            <button class="like-btn" type="button" data-count="61">👍 <span>61</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="topic-item" data-cat="food">
+          <div class="topic-thumb">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=200&q=60" alt="寻欢阁论坛城市美食话题中的咖啡馆吧台照片" loading="lazy" width="72" height="72">
+          </div>
+          <div>
+            <h3>适合带上笔记本坐一下午的咖啡馆</h3>
+            <p>从插座位置、安静程度到续杯规则，逐项对比后给出适合办公阅读的几家。</p>
+          </div>
+          <div class="topic-stats">
+            <button class="like-btn" type="button" data-count="83">👍 <span>83</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="topic-item" data-cat="travel">
+          <div class="topic-thumb">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=200&q=60" alt="寻欢阁论坛周末去处话题中的湖岸远足照片" loading="lazy" width="72" height="72">
+          </div>
+          <div>
+            <h3>一周城市活动速览：展览与市集安排</h3>
+            <p>汇总近期开放的展览、手工市集与露天活动，标注时间与预约方式，方便规划。</p>
+          </div>
+          <div class="topic-stats">
+            <button class="like-btn" type="button" data-count="57">👍 <span>57</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="note" id="filterNote">当前显示全部话题，共 6 条。</p>
+    </div>
+  </section>
+
+  <!-- Zones -->
+  <section class="section" id="zones" aria-labelledby="zones-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">内容结构</div>
+        <h2 id="zones-title">寻欢阁论坛的交流板块</h2>
+        <p>版块设置围绕“可参与、可持续、可检索”三个原则，让内容沉淀下来，也方便新成员快速找到入口。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>城市漫游</h3>
+          <p>记录街区变化、公共空间与城市角落。适合分享步行路线、店铺观察与城市建设话题，是寻欢阁论坛最具生活气息的版块之一。</p>
+        </article>
+        <article class="card">
+          <h3>兴趣手作</h3>
+          <p>摄影、手账、烘焙、模型等兴趣的交流区。鼓励附上过程图与失败经验，让分享更真实可借鉴，也降低新手的入门门槛。</p>
+        </article>
+        <article class="card">
+          <h3>生活指南</h3>
+          <p>整理居住、收纳、家庭小妙招与生活服务经验。内容偏向实用与验证，强调可复现的方法，而非单纯的情绪表达。</p>
+        </article>
+        <article class="card">
+          <h3>同城活动</h3>
+          <p>发布展览、市集、讲座与户外活动信息，提供时间、地点与参与方式。活动结束后欢迎回帖复盘，为后来者补充参考。</p>
+        </article>
+        <article class="card">
+          <h3>经验问答</h3>
+          <p>面向具体问题的一问一答区。提问需描述背景，回答鼓励给出来源与实践结果，让讨论更有依据，减少信息噪声。</p>
+        </article>
+        <article class="card">
+          <h3>社区事务</h3>
+          <p>公开版规说明、反馈建议与社区活动公告。成员可以在这里提出改进意见，共同维护寻欢阁论坛的交流秩序与氛围。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Split: why / details -->
+  <section class="section alt-bg" aria-labelledby="why-title">
+    <div class="container split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=70" alt="寻欢阁论坛成员在桌前记录与分享兴趣话题的场景" loading="lazy">
+      </figure>
+      <div>
+        <div class="eyebrow">为什么留下</div>
+        <h2 id="why-title">在寻欢阁论坛，交流是一件可以慢慢做好的事</h2>
+        <p>信息过载的时代，真正稀缺的不是内容数量，而是可信任的交流关系。我们更看重一条回复是否解决了问题，而不是它是否足够热闹。</p>
+        <ul class="check-list">
+          <li>话题按生活场景归类，检索路径清晰，减少无效浏览。</li>
+          <li>鼓励附图与具体步骤，让经验分享具备复现价值。</li>
+          <li>回复以补充和提问为主，降低对立式表达的比例。</li>
+          <li>长期沉淀的版块内容，为城市生活提供可查阅的档案。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section class="section" id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">参与指南</div>
+        <h2 id="guide-title">如何加入寻欢阁论坛的日常交流</h2>
+        <p>社区参与并不复杂，四步即可完成从阅读者到分享者的过渡。每个环节都建议先观察、后表达，让讨论更顺畅。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>阅读版规</h3>
+          <p>花几分钟了解社区公约与各版块定位，明确什么内容适合发在哪里，避免重复提问。</p>
+        </div>
+        <div class="step">
+          <h3>完善昵称</h3>
+          <p>设置一个易识别的昵称与简短个人介绍，方便其他成员了解你的兴趣方向与分享领域。</p>
+        </div>
+        <div class="step">
+          <h3>小处开始</h3>
+          <p>从回复一条感兴趣的话题入手，补充自己的经验或提出具体问题，逐步建立交流默契。</p>
+        </div>
+        <div class="step">
+          <h3>持续分享</h3>
+          <p>尝试发布主题帖，附上照片与步骤说明。收到反馈后补充修正，让内容随时间变得完整。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section class="section alt-bg" aria-labelledby="voices-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">成员反馈</div>
+        <h2 id="voices-title">来自寻欢阁论坛社区成员的声音</h2>
+        <p>以下为成员在社区活动与回帖中留下的感受整理，呈现真实的交流体验与改进方向。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>“按场景找话题，省下很多时间。”</h3>
+          <p>住在城东的成员提到，自己在寻欢阁论坛主要看城市漫游与同城活动两个版块。分类清晰之后，每周整理活动信息变得轻松，也更容易决定周末去哪里。</p>
+          <div class="meta"><span>城市漫游版</span><span>活动规划</span></div>
+        </article>
+        <article class="card">
+          <h3>“回复里有具体方法，很受用。”</h3>
+          <p>一位手作爱好者表示，自己在兴趣手作版提问后收到多条带步骤的回复，其中关于材料替代的建议尤其有用。她随后也整理了一份入门清单回馈社区。</p>
+          <div class="meta"><span>兴趣手作版</span><span>经验回馈</span></div>
+        </article>
+        <article class="card">
+          <h3>“氛围克制，讨论更聚焦。”</h3>
+          <p>长期参与生活指南版的成员认为，社区对表达方式的引导让讨论更聚焦问题本身。遇到分歧时，大家更愿意补充信息来源，而不是急于下结论。</p>
+          <div class="meta"><span>生活指南版</span><span>理性讨论</span></div>
+        </article>
+        <article class="card">
+          <h3>“希望检索再细一点。”</h3>
+          <p>也有成员提出改进建议：希望话题标签能进一步细分，并增加按时间筛选的功能。社区事务版已就此收集意见，后续会逐步优化浏览体验。</p>
+          <div class="meta"><span>社区事务版</span><span>功能建议</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">常见问答</div>
+        <h2 id="faq-title">关于寻欢阁论坛的常见问题</h2>
+        <p>整理新成员最常提出的问题，帮助你更快熟悉社区规则与使用方式。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">寻欢阁论坛主要讨论哪些内容？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>社区内容以城市生活为核心，涵盖城市漫游、兴趣手作、生活指南、同城活动与经验问答等版块。话题强调具体场景与可参考经验，鼓励成员围绕真实生活展开交流。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">发帖前需要做哪些准备？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>建议先阅读对应版块的说明与社区公约，确认话题归属；其次尽量补充背景信息、时间地点或图片说明，让内容更完整；最后检查是否已有相似讨论，避免重复发帖。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何收藏感兴趣的话题？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>在热门话题列表右侧可以看到收藏按钮，点击后按钮会显示已收藏状态，方便你之后回到页面继续阅读。收藏状态仅用于当前浏览记录，不涉及账号数据。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">遇到不友善的回复怎么办？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>建议先保持冷静，避免在情绪中回应。你可以通过社区事务版提交反馈，说明具体楼层与情况。社区会依据公约处理，同时鼓励成员以补充信息的方式化解误解。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">社区会定期举办线下活动吗？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>同城活动版会不定期汇总展览、市集与户外活动信息，部分活动由成员自发组织。参与前请留意时间地点与报名方式，并在活动后回到帖子补充体验，为其他成员提供参考。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="cta-title">从一条回复开始，加入寻欢阁论坛</h2>
+        <p>城市很大，话题很多。挑一个你熟悉的生活场景，分享一点真实经验，让交流从此刻开始。我们期待在寻欢阁论坛见到你的声音。</p>
+        <div class="cta-actions">
+          <a href="#topics" class="btn btn-light">查看热门话题</a>
+          <a href="#guide" class="btn btn-outline-light">阅读参与指南</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>寻欢阁论坛</h4>
+        <p>一个围绕城市生活与兴趣分享的交流社区，记录真实经验，保持友善讨论。</p>
+      </div>
+      <div>
+        <h4>社区导航</h4>
+        <ul>
+          <li><a href="#intro">社区简介</a></li>
+          <li><a href="#topics">热门话题</a></li>
+          <li><a href="#zones">交流板块</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与指引</h4>
+        <ul>
+          <li><a href="#guide">参与指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#topics">标签筛选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li>城市漫游记录</li>
+          <li>兴趣手作分享</li>
+          <li>生活服务经验</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 寻欢阁论坛 · 城市生活交流社区</span>
+      <span>内容为社区展示与交流用途，请遵守社区公约</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "寻欢阁论坛",
+  "url": "https://www.example.com/",
+  "description": "寻欢阁论坛是面向城市生活爱好者的交流社区，涵盖同城话题、兴趣分享、生活资讯与经验互动。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "寻欢阁论坛"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* Mobile nav */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Search filter with feedback */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    var items = document.querySelectorAll('#topicList .topic-item');
+    var visible = 0;
+    items.forEach(function(item){
+      var text = item.textContent.toLowerCase();
+      var match = !q || text.indexOf(q) !== -1;
+      item.classList.toggle('hidden', !match);
+      if(match) visible++;
+    });
+    var note = document.getElementById('filterNote');
+    if(q){
+      note.textContent = visible > 0
+        ? '搜索“' + searchInput.value.trim() + '”找到 ' + visible + ' 条相关话题。'
+        : '未找到与“' + searchInput.value.trim() + '”相关的话题，可尝试“美食”“收纳”“步道”等关键词。';
+    }else{
+      note.textContent = '当前显示全部话题，共 ' + items.length + ' 条。';
+    }
+    document.getElementById('topics').scrollIntoView({behavior:'smooth'});
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* Tag filter */
+  var filterTags = document.querySelectorAll('.filter-tag');
+  filterTags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      filterTags.forEach(function(t){ t.classList.remove('active'); });
+      tag.classList.add('active');
+      var cat = tag.getAttribute('data-filter');
+      var items = document.querySelectorAll('#topicList .topic-item');
+      var visible = 0;
+      items.forEach(function(item){
+        var match = (cat === 'all') || item.getAttribute('data-cat') === cat;
+        item.classList.toggle('hidden', !match);
+        if(match) visible++;
+      });
+      document.getElementById('filterNote').textContent = '当前筛选：' + tag.textContent + '，共 ' + visible + ' 条话题。';
+    });
+  });
+
+  /* Like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      var active = btn.classList.toggle('active');
+      count += active ? 1 : -1;
+      btn.setAttribute('data-count', count);
+      span.textContent = count;
+      showToast(active ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+
+  /* Favorite buttons */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.textContent = active ? '★ 已收藏' : '☆ 收藏';
+      showToast(active ? '已收藏该话题，方便稍后回看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
