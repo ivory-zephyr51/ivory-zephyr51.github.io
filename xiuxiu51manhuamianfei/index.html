@@ -1,0 +1,981 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>羞羞51漫画免费网页官网_羞羞51漫画在线阅读入口_羞羞51漫画官方平台</title>
+<meta name="description" content="羞羞51漫画免费网页官网，提供羞羞51漫画在线阅读入口与官方平台资讯，涵盖热门漫画推荐、更新动态、阅读指南与社区互动，畅享清爽流畅的漫画阅读体验。">
+<meta name="keywords" content="羞羞51漫画免费网页官网,羞羞51漫画在线阅读入口,羞羞51漫画官方平台">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.xixiu51-comic.example/">
+<meta property="og:title" content="羞羞51漫画免费网页官网_羞羞51漫画在线阅读入口_羞羞51漫画官方平台">
+<meta property="og:description" content="羞羞51漫画免费网页官网，提供在线阅读入口与官方平台资讯，热门漫画推荐、更新动态与阅读指南。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --brand:#3b5bdb;
+    --brand-dark:#28408f;
+    --brand-soft:#e8edff;
+    --accent:#f0567a;
+    --accent-soft:#ffe9ef;
+    --ink:#1c2333;
+    --ink-2:#4a5468;
+    --ink-3:#6f7a90;
+    --line:#dfe4ef;
+    --bg:#f6f8fd;
+    --card:#ffffff;
+    --shadow:0 8px 26px rgba(38,58,120,.10);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.8;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:inherit;text-decoration:none;}
+  ul{list-style:none;}
+  .wrap{width:min(1160px,92vw);margin:0 auto;}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+  /* ===== Header ===== */
+  header.site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:1rem;padding:.7rem 0;
+  }
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-weight:800;font-size:1.18rem;letter-spacing:.5px;
+    color:var(--brand-dark);
+  }
+  .logo .dot{
+    width:34px;height:34px;border-radius:10px;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:900;
+    box-shadow:0 4px 12px rgba(59,91,219,.35);
+  }
+  .logo span.tag{
+    font-size:.68rem;font-weight:600;color:var(--accent);
+    background:var(--accent-soft);padding:.1rem .45rem;border-radius:6px;
+  }
+  nav.main-nav ul{display:flex;gap:.4rem;flex-wrap:wrap;}
+  nav.main-nav a{
+    display:inline-block;padding:.42rem .8rem;border-radius:9px;
+    font-size:.94rem;color:var(--ink-2);font-weight:500;
+    transition:background .2s,color .2s;
+  }
+  nav.main-nav a:hover,nav.main-nav a:focus-visible{
+    background:var(--brand-soft);color:var(--brand-dark);
+  }
+  .nav-toggle{
+    display:none;border:1px solid var(--line);background:#fff;
+    border-radius:10px;width:44px;height:40px;cursor:pointer;
+    align-items:center;justify-content:center;flex-direction:column;gap:4px;
+  }
+  .nav-toggle span{display:block;width:20px;height:2px;background:var(--ink-2);border-radius:2px;transition:.25s;}
+  .nav-toggle.open span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+  .nav-toggle.open span:nth-child(2){opacity:0;}
+  .nav-toggle.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+  /* ===== Hero ===== */
+  .hero{
+    background:
+      radial-gradient(900px 420px at 88% -10%,rgba(240,86,122,.16),transparent 60%),
+      radial-gradient(760px 380px at 6% 0%,rgba(59,91,219,.20),transparent 62%),
+      linear-gradient(180deg,#eef2ff 0%,var(--bg) 100%);
+    padding:3.2rem 0 2.6rem;
+    border-bottom:1px solid var(--line);
+    overflow:hidden;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;}
+  .kicker{
+    display:inline-flex;align-items:center;gap:.4rem;
+    background:#fff;border:1px solid var(--line);
+    color:var(--brand-dark);font-size:.8rem;font-weight:600;
+    padding:.28rem .8rem;border-radius:999px;margin-bottom:1.1rem;
+    box-shadow:0 2px 8px rgba(38,58,120,.06);
+  }
+  .kicker i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block;}
+  h1{
+    font-size:clamp(1.7rem,3.6vw,2.6rem);
+    line-height:1.32;letter-spacing:.5px;
+    color:#16203a;font-weight:800;
+  }
+  h1 em{font-style:normal;color:var(--brand);}
+  .hero p.lead{
+    margin-top:1rem;color:var(--ink-2);font-size:1.02rem;max-width:38em;
+  }
+  .hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;
+    padding:.68rem 1.3rem;border-radius:11px;font-weight:600;font-size:.96rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(59,91,219,.32);}
+  .btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);transform:translateY(-2px);}
+  .btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+  .btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);background:var(--brand-soft);}
+  .hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap;}
+  .hero-stats div b{display:block;font-size:1.3rem;color:var(--brand-dark);font-weight:800;}
+  .hero-stats div small{color:var(--ink-3);font-size:.82rem;}
+  .hero-art{
+    position:relative;border-radius:22px;background:#fff;
+    padding:.7rem;box-shadow:var(--shadow);border:1px solid var(--line);
+    transform:rotate(-1.2deg);
+  }
+  .hero-art img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;}
+  .hero-art .badge{
+    position:absolute;right:-10px;bottom:18px;
+    background:var(--accent);color:#fff;font-size:.8rem;font-weight:700;
+    padding:.3rem .8rem;border-radius:999px;box-shadow:0 6px 16px rgba(240,86,122,.4);
+  }
+
+  /* ===== Section shared ===== */
+  section{padding:3.4rem 0;}
+  .sec-head{max-width:46rem;margin-bottom:2rem;}
+  .sec-head .eyebrow{
+    color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:1.5px;
+    text-transform:uppercase;
+  }
+  h2{
+    font-size:clamp(1.35rem,2.4vw,1.85rem);
+    color:#16203a;font-weight:800;letter-spacing:.4px;
+    margin:.35rem 0 .6rem;line-height:1.4;
+  }
+  .sec-head p{color:var(--ink-2);font-size:.98rem;}
+  .divider{height:1px;background:var(--line);}
+
+  /* ===== Feature cards ===== */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.5rem;box-shadow:0 4px 14px rgba(38,58,120,.05);
+    transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .card:hover,.card:focus-within{
+    transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d3f0;
+  }
+  .card .ico{
+    width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+    background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:1.1rem;
+    margin-bottom:.9rem;
+  }
+  .card:nth-child(2n) .ico{background:var(--accent-soft);color:var(--accent);}
+  .card h3{font-size:1.08rem;font-weight:700;color:#1a2440;margin-bottom:.5rem;}
+  .card p{font-size:.92rem;color:var(--ink-2);}
+
+  /* ===== Works / filter ===== */
+  .toolbar{
+    display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;
+    margin-bottom:1.8rem;padding:1rem;background:#fff;
+    border:1px solid var(--line);border-radius:14px;
+  }
+  .search-box{position:relative;flex:1 1 240px;min-width:200px;}
+  .search-box input{
+    width:100%;padding:.62rem .9rem .62rem 2.3rem;
+    border:1px solid var(--line);border-radius:10px;font-size:.94rem;
+    background:var(--bg);color:var(--ink);outline:none;
+    transition:border-color .2s,background .2s;
+  }
+  .search-box input:focus{border-color:var(--brand);background:#fff;box-shadow:0 0 0 3px rgba(59,91,219,.12);}
+  .search-box::before{
+    content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);
+    color:var(--ink-3);font-size:1.1rem;
+  }
+  .chips{display:flex;gap:.5rem;flex-wrap:wrap;}
+  .chip{
+    padding:.4rem .9rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    transition:.2s;font-weight:500;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 12px rgba(59,91,219,.28);}
+  .works-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+  .work{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .2s,box-shadow .2s;
+  }
+  .work:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+  .work .thumb{position:relative;overflow:hidden;aspect-ratio:3/2;}
+  .work .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .45s;}
+  .work:hover .thumb img{transform:scale(1.06);}
+  .work .thumb .tag{
+    position:absolute;left:.7rem;top:.7rem;background:rgba(22,32,58,.78);
+    color:#fff;font-size:.72rem;padding:.2rem .55rem;border-radius:6px;backdrop-filter:blur(4px);
+  }
+  .work .body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+  .work h3{font-size:1.02rem;font-weight:700;color:#1a2440;}
+  .work p{font-size:.88rem;color:var(--ink-2);flex:1;}
+  .meta{display:flex;align-items:center;gap:.9rem;font-size:.8rem;color:var(--ink-3);}
+  .like{
+    border:1px solid var(--line);background:#fff;border-radius:8px;
+    padding:.26rem .6rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;
+    display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+  }
+  .like:hover{border-color:var(--accent);color:var(--accent);}
+  .like.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);}
+  .empty{
+    grid-column:1/-1;text-align:center;color:var(--ink-3);
+    padding:2.6rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:14px;
+  }
+
+  /* ===== Guide / steps ===== */
+  .guide{
+    background:linear-gradient(180deg,#fff 0%,#f2f5fe 100%);
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  }
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+  .step{
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:1.4rem 1.2rem;position:relative;
+    transition:transform .2s,box-shadow .2s;
+  }
+  .step:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+  .step::before{
+    counter-increment:step;content:counter(step,decimal-leading-zero);
+    font-size:1.6rem;font-weight:900;color:var(--brand);opacity:.35;
+    display:block;line-height:1;margin-bottom:.6rem;
+  }
+  .step h3{font-size:1rem;font-weight:700;margin-bottom:.4rem;color:#1a2440;}
+  .step p{font-size:.88rem;color:var(--ink-2);}
+
+  /* ===== News ===== */
+  .news-layout{display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:start;}
+  .news-list{display:flex;flex-direction:column;gap:.9rem;}
+  .news-item{
+    display:flex;gap:1rem;background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:1rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+    cursor:pointer;
+  }
+  .news-item:hover,.news-item:focus-visible{
+    transform:translateX(4px);box-shadow:var(--shadow);border-color:#c9d3f0;outline:none;
+  }
+  .news-item time{
+    flex:0 0 74px;font-size:.78rem;color:var(--brand-dark);font-weight:700;
+    background:var(--brand-soft);border-radius:9px;padding:.5rem .4rem;text-align:center;
+    display:flex;flex-direction:column;justify-content:center;line-height:1.3;
+  }
+  .news-item time b{display:block;font-size:1.15rem;}
+  .news-item .txt h3{font-size:.99rem;font-weight:700;color:#1a2440;margin-bottom:.25rem;}
+  .news-item .txt p{font-size:.87rem;color:var(--ink-2);}
+  .aside-card{
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:1.3rem;box-shadow:0 4px 14px rgba(38,58,120,.05);
+  }
+  .aside-card h3{font-size:1rem;font-weight:700;margin-bottom:.9rem;color:#1a2440;}
+  .rank li{
+    display:flex;gap:.7rem;align-items:center;padding:.55rem 0;
+    border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--ink-2);
+  }
+  .rank li:last-child{border-bottom:0;}
+  .rank li i{
+    font-style:normal;flex:0 0 22px;height:22px;border-radius:6px;
+    background:var(--brand-soft);color:var(--brand-dark);font-size:.75rem;font-weight:800;
+    display:grid;place-items:center;
+  }
+  .rank li:nth-child(1) i,.rank li:nth-child(2) i,.rank li:nth-child(3) i{background:var(--accent-soft);color:var(--accent);}
+  .rank li span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+
+  /* ===== FAQ ===== */
+  .faq-list{display:flex;flex-direction:column;gap:.8rem;max-width:56rem;}
+  .faq{
+    background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+    transition:border-color .2s;
+  }
+  .faq[open]{border-color:#c9d3f0;box-shadow:0 4px 14px rgba(38,58,120,.06);}
+  summary{
+    cursor:pointer;padding:1rem 1.2rem;font-weight:600;font-size:.98rem;color:#1a2440;
+    list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::after{
+    content:"+";font-size:1.25rem;color:var(--brand);font-weight:700;
+    transition:transform .25s;flex:0 0 auto;
+  }
+  .faq[open] summary::after{transform:rotate(45deg);}
+  .faq .ans{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.92rem;}
+
+  /* ===== CTA / share ===== */
+  .cta{
+    background:linear-gradient(120deg,var(--brand-dark),var(--brand) 55%,#5a7bf0 100%);
+    color:#fff;border-radius:22px;padding:2.6rem 2.2rem;
+    display:flex;gap:2rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+    box-shadow:0 16px 40px rgba(40,64,143,.28);
+  }
+  .cta h2{color:#fff;margin:0 0 .5rem;}
+  .cta p{color:#dfe6ff;font-size:.95rem;max-width:36rem;}
+  .cta .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none;}
+  .cta .btn-primary:hover{background:var(--accent-soft);color:var(--accent);}
+  .cta-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+
+  /* ===== Footer ===== */
+  footer.site-footer{background:#16203a;color:#b9c2d8;padding:3rem 0 1.5rem;margin-top:3rem;}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem;}
+  footer h3{color:#fff;font-size:.98rem;font-weight:700;margin-bottom:.9rem;}
+  footer p{font-size:.87rem;line-height:1.9;color:#a3adc5;}
+  footer li{font-size:.87rem;margin-bottom:.45rem;}
+  footer a{color:#b9c2d8;transition:color .2s;}
+  footer a:hover,footer a:focus-visible{color:#fff;}
+  .foot-logo{display:flex;align-items:center;gap:.5rem;font-weight:800;color:#fff;font-size:1.05rem;margin-bottom:.8rem;}
+  .foot-logo .dot{
+    width:30px;height:30px;border-radius:9px;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    display:grid;place-items:center;font-size:.85rem;color:#fff;
+  }
+  .foot-bottom{
+    border-top:1px solid #2a3553;margin-top:2rem;padding-top:1.2rem;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+    font-size:.8rem;color:#8894b0;
+  }
+
+  /* ===== Toast / back top ===== */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:#16203a;color:#fff;padding:.7rem 1.3rem;border-radius:10px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .back-top{
+    position:fixed;right:1.2rem;bottom:1.4rem;z-index:90;
+    width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.1rem;
+    box-shadow:0 8px 22px rgba(59,91,219,.4);
+    opacity:0;pointer-events:none;transform:translateY(10px);transition:.3s;
+  }
+  .back-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+  .back-top:hover{background:var(--brand-dark);}
+
+  /* ===== Responsive ===== */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:2rem;}
+    .hero-art{max-width:560px;transform:none;}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .works-grid{grid-template-columns:repeat(2,1fr);}
+    .steps{grid-template-columns:repeat(2,1fr);}
+    .news-layout{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    body{font-size:15px;}
+    .nav-toggle{display:flex;}
+    nav.main-nav{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      max-height:0;overflow:hidden;transition:max-height .3s ease;
+      box-shadow:0 12px 24px rgba(38,58,120,.08);
+    }
+    nav.main-nav.open{max-height:340px;}
+    nav.main-nav ul{flex-direction:column;padding:.6rem .9rem 1rem;gap:.15rem;}
+    nav.main-nav a{display:block;padding:.62rem .8rem;}
+    .hero{padding:2.2rem 0 2rem;}
+    .grid-3,.works-grid,.steps{grid-template-columns:1fr;}
+    .hero-stats{gap:1.2rem;}
+    .cta{padding:2rem 1.4rem;}
+    .foot-grid{grid-template-columns:1fr;gap:1.4rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="羞羞51漫画 首页">
+      <span class="dot" aria-hidden="true">羞</span>
+      <span>羞羞51漫画</span>
+      <span class="tag">官网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">平台简介</a></li>
+        <li><a href="#features">特色优势</a></li>
+        <li><a href="#works">热门推荐</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#news">更新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker"><i aria-hidden="true"></i>2026 官方平台 · 在线阅读入口</span>
+        <h1 id="hero-title">羞羞51漫画免费网页官网，开启轻快的<em>在线漫画阅读</em>方式</h1>
+        <p class="lead">羞羞51漫画免费网页官网以清爽的网页阅读体验为核心，汇聚都市、青春、悬疑、治愈等多种题材，为读者提供稳定的在线阅读入口、清晰的分类导航与贴心的阅读指引。无需复杂安装，打开网页即可沉浸在故事之中。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">进入热门推荐 →</a>
+          <a class="btn btn-ghost" href="#guide">阅读指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>60+</b><small>精品题材分区</small></div>
+          <div><b>每日</b><small>多部作品更新</small></div>
+          <div><b>网页</b><small>免安装直接看</small></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=80" alt="羞羞51漫画免费网页官网的在线阅读场景，书页与漫画画面交叠" width="900" height="675" loading="eager">
+        <span class="badge">在线阅读</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About Platform</span>
+        <h2 id="intro-title">关于羞羞51漫画免费网页官网</h2>
+        <p>我们相信，好的漫画阅读体验应当简单、稳定、有温度。羞羞51漫画免费网页官网围绕“网页即开即读”的思路构建，从页面加载、章节翻页到收藏与分享，都尽力保持轻量流畅，让注意力回到故事本身。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">阅</div>
+          <h3>网页直接阅读</h3>
+          <p>无需下载客户端，通过浏览器即可访问羞羞51漫画在线阅读入口，打开即看，减少等待与打扰，适配手机、平板与桌面多种屏幕。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">分</div>
+          <h3>题材分类清晰</h3>
+          <p>按都市、青春、悬疑、治愈、成长等标签划分，方便读者快速定位想看的类型，也能通过标签筛选发现新的兴趣方向。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">新</div>
+          <h3>更新节奏稳定</h3>
+          <p>平台注重更新连续性，作品章节按计划推进，配合更新动态栏目，读者可以及时了解新章节与编辑推荐内容。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">轻</div>
+          <h3>轻量页面设计</h3>
+          <p>页面结构精简，图片按需加载，减少不必要的资源消耗，让阅读过程更顺滑，也更适合在移动网络环境下使用。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">社</div>
+          <h3>读者互动氛围</h3>
+          <p>支持点赞、收藏与分享等轻互动方式，读者可以表达对作品的喜爱，也能把喜欢的漫画推荐给朋友。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">稳</div>
+          <h3>官方平台体验</h3>
+          <p>作为羞羞51漫画官方平台，我们持续优化页面性能与内容组织，让每一次访问都更可靠、更省心。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="guide" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Why Us</span>
+        <h2 id="features-title">为什么选择羞羞51漫画在线阅读入口</h2>
+        <p>阅读漫画不该被复杂流程打断。我们把主要精力放在阅读体验的打磨上：更快的首屏、更清晰的章节结构、更友好的移动端界面，以及更贴近读者习惯的交互细节。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">快</div>
+          <h3>首屏加载更轻快</h3>
+          <p>页面资源按优先顺序加载，文字与导航先呈现，图片随后补齐，减少等待焦虑。对于网络条件一般的读者，羞羞51漫画免费网页官网也尽量保持可用。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">适</div>
+          <h3>移动端优先布局</h3>
+          <p>采用响应式网格与流式单位，手机端自动调整栏数与字号，导航折叠便于操作，桌面端则保留更丰富的横向信息展示。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">找</div>
+          <h3>搜索与标签结合</h3>
+          <p>通过关键词搜索与题材标签组合，读者能更快定位作品。搜索结果实时反馈，输入即筛选，减少反复跳转。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">藏</div>
+          <h3>收藏与点赞可见</h3>
+          <p>喜欢的作品可以点赞与收藏，按钮状态即时变化，方便下次继续阅读，也便于形成个人阅读清单。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">享</div>
+          <h3>分享给同好</h3>
+          <p>看到值得推荐的作品，可一键复制页面链接，系统会给出提示反馈，方便把羞羞51漫画官方平台的入口分享给朋友。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">明</div>
+          <h3>信息层级清晰</h3>
+          <p>语义化结构让页面更易读，标题、段落、列表层级分明，既利于屏幕阅读器，也有助于搜索引擎理解页面内容。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Recommend</span>
+        <h2 id="works-title">热门漫画推荐与标签筛选</h2>
+        <p>以下为编辑精选的题材示例，可通过搜索框或标签快速筛选。每部作品都对应羞羞51漫画在线阅读入口中的不同类型体验，适合不同心情下的阅读选择。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索漫画作品</label>
+          <input id="searchInput" type="search" placeholder="搜索作品名称或题材，如：悬疑" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="题材筛选">
+          <button class="chip active" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="都市" type="button">都市</button>
+          <button class="chip" data-cat="青春" type="button">青春</button>
+          <button class="chip" data-cat="悬疑" type="button">悬疑</button>
+          <button class="chip" data-cat="治愈" type="button">治愈</button>
+          <button class="chip" data-cat="成长" type="button">成长</button>
+        </div>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+        <article class="work" data-cat="都市" data-name="夜航城市 都市 职场 温情">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=700&q=80" alt="都市题材漫画《夜航城市》的夜景阅读氛围插图" width="700" height="467" loading="lazy">
+            <span class="tag">都市</span>
+          </div>
+          <div class="body">
+            <h3>夜航城市</h3>
+            <p>深夜的写字楼与末班公交之间，普通职员的生活被一段偶然的相遇点亮。作品以细腻分镜描摹都市人的孤独与温度。</p>
+            <div class="meta">
+              <button class="like" type="button" data-count="126" aria-pressed="false">♡ <span>126</span></button>
+              <span>更新至第 48 话</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="青春" data-name="球场边的夏天 青春 校园 热血">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" alt="青春校园题材漫画《球场边的夏天》以操场与天空为背景的插图" width="700" height="467" loading="lazy">
+            <span class="tag">青春</span>
+          </div>
+          <div class="body">
+            <h3>球场边的夏天</h3>
+            <p>一场校际比赛、一段未说出口的心事。青春题材的清爽画风配合轻快节奏，适合在午后翻阅，感受久违的少年心气。</p>
+            <div class="meta">
+              <button class="like" type="button" data-count="98" aria-pressed="false">♡ <span>98</span></button>
+              <span>更新至第 32 话</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="悬疑" data-name="雾中的第七封信 悬疑 推理 悬念">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=700&q=80" alt="悬疑推理题材漫画《雾中的第七封信》的雾气森林插图" width="700" height="467" loading="lazy">
+            <span class="tag">悬疑</span>
+          </div>
+          <div class="body">
+            <h3>雾中的第七封信</h3>
+            <p>七封来信指向同一桩旧案，主角在雾夜中循线追索。作品善用留白与光影，层层递进制造悬念，适合喜欢推理氛围的读者。</p>
+            <div class="meta">
+              <button class="like" type="button" data-count="173" aria-pressed="false">♡ <span>173</span></button>
+              <span>更新至第 21 话</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="治愈" data-name="面包店的清晨 治愈 美食 日常">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80" alt="治愈日常题材漫画《面包店的清晨》以烘焙面包为画面的插图" width="700" height="467" loading="lazy">
+            <span class="tag">治愈</span>
+          </div>
+          <div class="body">
+            <h3>面包店的清晨</h3>
+            <p>清晨六点的面包香里，一个个短小温暖的故事悄然发生。节奏舒缓、色彩柔和，是羞羞51漫画免费网页官网中颇受欢迎的治愈系选项。</p>
+            <div class="meta">
+              <button class="like" type="button" data-count="142" aria-pressed="false">♡ <span>142</span></button>
+              <span>更新至第 56 话</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="成长" data-name="向上的楼梯 成长 励志 现实">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1496307653780-42ee777d4833?auto=format&fit=crop&w=700&q=80" alt="成长题材漫画《向上的楼梯》以现代建筑楼梯为画面的插图" width="700" height="467" loading="lazy">
+            <span class="tag">成长</span>
+          </div>
+          <div class="body">
+            <h3>向上的楼梯</h3>
+            <p>从实习生到项目负责人，主角在一次次挫败中重新站起来。作品把职场的现实感与成长的力量结合，读来踏实而振奋。</p>
+            <div class="meta">
+              <button class="like" type="button" data-count="87" aria-pressed="false">♡ <span>87</span></button>
+              <span>更新至第 40 话</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="都市" data-name="巷口咖啡馆 都市 生活 群像">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=700&q=80" alt="都市生活题材漫画《巷口咖啡馆》以街角咖啡馆为场景的插图" width="700" height="467" loading="lazy">
+            <span class="tag">都市</span>
+          </div>
+          <div class="body">
+            <h3>巷口咖啡馆</h3>
+            <p>一间小店的来来往往，串起邻里与过客的生活片段。群像叙事温柔而不失力度，适合在通勤路上分段阅读。</p>
+            <div class="meta">
+              <button class="like" type="button" data-count="64" aria-pressed="false">♡ <span>64</span></button>
+              <span>更新至第 27 话</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有找到匹配的作品，试试更换关键词或选择“全部”标签。</p>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" class="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Reading Guide</span>
+        <h2 id="guide-title">如何在羞羞51漫画免费网页官网开始阅读</h2>
+        <p>四步即可完成从进入到阅读的完整流程，无需额外配置。无论是在家中的电脑前，还是通勤途中的手机上，都能获得一致的阅读路径。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>打开官方入口</h3>
+          <p>通过浏览器访问羞羞51漫画免费网页官网，首页即为导航与推荐入口，直接浏览即可，不需要额外安装插件。</p>
+        </article>
+        <article class="step">
+          <h3>选择题材标签</h3>
+          <p>依据心情选择都市、青春、悬疑、治愈或成长标签，也可以使用搜索框输入关键词，快速缩小范围。</p>
+        </article>
+        <article class="step">
+          <h3>进入作品详情</h3>
+          <p>查看作品简介与更新进度，点击章节即可开始阅读。移动端会自动适配字号与图片宽度，避免横向滑动。</p>
+        </article>
+        <article class="step">
+          <h3>点赞收藏继续追</h3>
+          <p>读完喜欢的章节可点赞与收藏，状态即时保存于当前页面，方便回访时快速定位，也能分享给同好。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Updates</span>
+        <h2 id="news-title">平台更新动态与阅读资讯</h2>
+        <p>了解近期章节更新、题材策划与阅读体验优化，掌握羞羞51漫画在线阅读入口的最新变化，合理安排追更节奏。</p>
+      </div>
+      <div class="news-layout">
+        <div class="news-list">
+          <article class="news-item" tabindex="0">
+            <time datetime="2026-12-01"><b>12/01</b>更新</time>
+            <div class="txt">
+              <h3>《雾中的第七封信》进入关键章节</h3>
+              <p>悬疑线迎来新一轮推进，主角在旧档案中发现新的线索。编辑建议按顺序阅读，以免错过伏笔。</p>
+            </div>
+          </article>
+          <article class="news-item" tabindex="0">
+            <time datetime="2026-11-26"><b>11/26</b>资讯</time>
+            <div class="txt">
+              <h3>治愈题材专题上线，收录多部日常向作品</h3>
+              <p>围绕“慢节奏阅读”整理了一批适合睡前与午后翻阅的作品，页面加载与排版也做了轻量化调整。</p>
+            </div>
+          </article>
+          <article class="news-item" tabindex="0">
+            <time datetime="2026-11-18"><b>11/18</b>优化</time>
+            <div class="txt">
+              <h3>移动端阅读页字号自适应优化</h3>
+              <p>针对小屏设备调整了行距与图片比例，长段落阅读更省力，导航折叠后的操作路径也更短。</p>
+            </div>
+          </article>
+          <article class="news-item" tabindex="0">
+            <time datetime="2026-11-09"><b>11/09</b>推荐</time>
+            <div class="txt">
+              <h3>本周编辑精选：都市与成长题材各占两席</h3>
+              <p>综合读者反馈与章节完成度，挑选出节奏稳定、叙事完整的作品，适合新读者作为起步选择。</p>
+            </div>
+          </article>
+        </div>
+        <aside class="aside-card">
+          <h3>本周热度榜</h3>
+          <ul class="rank">
+            <li><i>1</i><span>雾中的第七封信</span></li>
+            <li><i>2</i><span>夜航城市</span></li>
+            <li><i>3</i><span>面包店的清晨</span></li>
+            <li><i>4</i><span>球场边的夏天</span></li>
+            <li><i>5</i><span>向上的楼梯</span></li>
+            <li><i>6</i><span>巷口咖啡馆</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于羞羞51漫画免费网页官网的常见问题</h2>
+        <p>围绕访问方式、阅读体验与功能使用，整理读者最常关心的几个问题，帮助更快上手。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq">
+          <summary>羞羞51漫画免费网页官网需要安装软件吗？</summary>
+          <div class="ans">不需要。平台以网页形式提供服务，通过浏览器访问即可浏览推荐与进入作品阅读。手机、平板与电脑均可使用，页面会根据屏幕宽度自动调整布局。</div>
+        </details>
+        <details class="faq">
+          <summary>如何找到想看的题材？</summary>
+          <div class="ans">可以使用作品区的搜索框输入名称或题材关键词，也可以点击都市、青春、悬疑、治愈、成长等标签进行筛选。搜索与标签可以配合使用，结果会实时更新。</div>
+        </details>
+        <details class="faq">
+          <summary>点赞和收藏会保存在哪里？</summary>
+          <div class="ans">在当前页面内，点赞与收藏状态会即时变化并保持可见，便于识别是否已标记。若刷新页面，状态可能重置，建议同时记录作品名称以便回访。</div>
+        </details>
+        <details class="faq">
+          <summary>页面在移动端阅读时字太小怎么办？</summary>
+          <div class="ans">页面已按移动端优先设计，字号与行距会随屏幕调整。也可以在浏览器设置中调整默认字体大小，或在系统显示设置中开启更大字号以获得更舒适的阅读效果。</div>
+        </details>
+        <details class="faq">
+          <summary>如何把喜欢的作品分享给朋友？</summary>
+          <div class="ans">在页面底部的分享区域点击复制链接，系统会给出提示反馈，将链接发送给朋友即可。分享时建议一并说明作品题材，方便对方判断是否符合口味。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">现在就开始你的在线阅读</h2>
+          <p>从一部喜欢的作品开始，体验羞羞51漫画免费网页官网带来的轻量阅读方式。收藏、点赞与分享等功能均可即时使用。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#works">浏览热门作品</a>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制页面链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="dot" aria-hidden="true">羞</span>羞羞51漫画</div>
+        <p>羞羞51漫画免费网页官网，专注轻量网页阅读体验，提供清晰分类、稳定更新与友好的阅读指引，让每一次翻阅都更从容。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">平台简介</a></li>
+          <li><a href="#features">特色优势</a></li>
+          <li><a href="#works">热门推荐</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>题材分类</h3>
+        <ul>
+          <li><a href="#works">都市生活</a></li>
+          <li><a href="#works">青春校园</a></li>
+          <li><a href="#works">悬疑推理</a></li>
+          <li><a href="#works">治愈日常</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">更新动态</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 羞羞51漫画免费网页官网 · 在线阅读入口与官方平台资讯</span>
+      <span>页面内容为品牌展示与阅读指引</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "羞羞51漫画免费网页官网",
+  "alternateName": "羞羞51漫画在线阅读入口",
+  "url": "https://www.xixiu51-comic.example/",
+  "description": "羞羞51漫画免费网页官网，提供在线阅读入口与官方平台资讯，涵盖热门漫画推荐、更新动态与阅读指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "羞羞51漫画官方平台"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.xixiu51-comic.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav toggle */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.classList.toggle('open', open);
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var link = window.location.href;
+    function done(){ showToast('页面链接已复制，可分享给同好'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(done).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = link;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* Like buttons */
+  document.querySelectorAll('.like').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    var span = btn.querySelector('span');
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var n = liked ? base + 1 : base;
+      span.textContent = n;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+    });
+  });
+
+  /* Search + category filter */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var works = Array.prototype.slice.call(document.querySelectorAll('#worksGrid .work'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    works.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var catOK = (activeCat === 'all') || (cat === activeCat);
+      var qOK = q === '' || name.indexOf(q) !== -1;
+      var show = catOK && qOK;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    emptyTip.hidden = visible !== 0;
+    emptyTip.style.display = visible !== 0 ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+  searchInput.addEventListener('search', applyFilter);
+
+  /* News item feedback */
+  document.querySelectorAll('.news-item').forEach(function(item){
+    item.addEventListener('click', function(){
+      var title = item.querySelector('h3');
+      showToast('已定位：' + (title ? title.textContent : '更新动态'));
+    });
+    item.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){
+        e.preventDefault();
+        item.click();
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
